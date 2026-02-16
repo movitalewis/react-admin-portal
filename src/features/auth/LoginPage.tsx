@@ -1,22 +1,20 @@
-import { useAuth } from './auth.context';
+import { useAuth } from './auth.hook';
 
 const LoginPage = () => {
   const { login } = useAuth();
 
-  const handleLogin = (role: 'ADMIN' | 'USER') => {
+  const handleLogin = () => {
     login({
       id: '1',
-      name: 'John Doe',
-      role,
+      email: 'john@example.com',
+      role: 'admin',
     });
   };
 
   return (
-    <div>
-      <h2>Login</h2>
-      <button onClick={() => handleLogin('ADMIN')}>Login as Admin</button>
-      <button onClick={() => handleLogin('USER')}>Login as User</button>
-    </div>
+    <button className="btn btn-primary" onClick={handleLogin}>
+      Login
+    </button>
   );
 };
 

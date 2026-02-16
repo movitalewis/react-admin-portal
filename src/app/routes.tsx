@@ -23,7 +23,7 @@ const AppRoutes = () => {
         <Route
           path="/users"
           element={
-            <ProtectedRoute allowedRoles={['ADMIN']}>
+            <ProtectedRoute allowedRoles={['admin']}>
               <div>User Management</div>
             </ProtectedRoute>
           }
