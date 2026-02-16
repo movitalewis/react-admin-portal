@@ -5,7 +5,6 @@ import ProtectedRoute from '../components/common/ProtectedRoute';
 
 import UsersPage from '../features/users/UsersPage';
 
-
 const AppRoutes = () => {
   return (
     <Routes>
