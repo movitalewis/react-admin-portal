@@ -1,12 +1,19 @@
 export type UserRole = 'ADMIN' | 'USER';
 
-export interface AuthUser {
+export interface User {
   id: string;
   name: string;
   role: UserRole;
 }
 
 export interface AuthState {
-  user: AuthUser | null;
+  user: User | null;
   isAuthenticated: boolean;
+}
+
+export interface AuthContextType {
+  isAuthenticated: boolean;
+  user: User | null;
+  login: (user: User) => void;
+  logout: () => void;
 }
